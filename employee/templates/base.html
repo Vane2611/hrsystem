@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}{% endblock %}</title>
+    {% load static %}
+    <link rel="stylesheet" href=" {%static 'style/main.css'%}">
+    <link rel="stylesheet" href="{%static 'style/bootstrap-5.3.8-dist/css/bootstrap.css'%}">
+</head>
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="{% url 'index' %}">Home</a></li>
+            <li><a href="{% url 'about' %}">About</a></li>
+            
+            <li><a href="{% url 'gallery' %}">Gallery</a></li>
+        </ul>
+    <!--    <ol>-->
+    <!--        <li>Mangoes</li>-->
+    <!--        <li>Oranges</li>-->
+    <!--        <li>Pineapples</li>-->
+    <!--        <li>Banana</li>-->
+    <!--    </ol>-->
+    </nav>
+
+    <footer>
+        &copy Deliverence church. All rights reserved
+    </footer>
+    {% block content %}{% endblock %}
+    <script src="../../static/style/bootstrap-5.3.8-dist/js/bootstrap.bundle.js"></script>    
+</body>
+</html>
